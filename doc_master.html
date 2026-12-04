@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doc Master Privacy Policy / 문서 마스터 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --accent:#2f6fde; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f5f5f7; --muted:#a1a1a6; --line:#3a3a3c; --accent:#6ea0ff; } }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+         color: var(--fg); max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 1.6em; line-height: 1.3; margin: 0.4em 0 0.2em; }
+  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+  th, td { border-top: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .toggle { display: flex; gap: 8px; justify-content: flex-end; }
+  .toggle button { font: inherit; padding: 4px 14px; border-radius: 16px; border: 1px solid var(--line); background: none; color: var(--fg); cursor: pointer; }
+  .toggle button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  [lang-block] { display: none; }
+  [lang-block].on { display: block; }
+</style>
+</head>
+<body>
+<div class="toggle" role="group" aria-label="Language">
+  <button type="button" data-l="ko">한국어</button>
+  <button type="button" data-l="en">English</button>
+</div>
+<section lang-block="ko">
+<h1>문서 마스터 개인정보처리방침</h1>
+<p class="muted">개정일: 2026-12-04</p>
+<p>문서 마스터(이하 “앱”)은 회원가입·로그인이 없고, 운영자 서버도 없습니다. 사진·문서·동영상은 기기 안에서만 처리되며 운영자에게 전송되지 않습니다.</p>
+<h2>1. 수집하는 개인정보</h2><p>운영자는 어떤 개인정보도 수집·저장·전송하지 않습니다. 작업 기록(파일 이름·크기·날짜)과 설정은 기기 안에만 저장되며, 설정 화면에서 기록을 지우거나 앱을 삭제하면 함께 지워집니다.</p>
+<h2>2. 권한과 사용 목적</h2>
+<table>
+    <tr><th>권한·접근</th><th>사용 목적</th></tr>
+    <tr><td>Android · 인터넷(INTERNET)</td><td>광고 표시, Google Play 결제, Google ML Kit 문서 스캐너 모듈 설치(Google Play 서비스)에 사용합니다. 문서 처리는 기기 안에서 합니다.</td></tr>
+    <tr><td>Android · 카메라 스캔</td><td>Google ML Kit 문서 스캐너(Google Play 서비스 화면)가 카메라를 사용합니다. 촬영한 페이지는 이 앱으로만 전달됩니다.</td></tr>
+    <tr><td>Android · 저장소 쓰기(Android 8–9에서만)</td><td>PDF 페이지를 이미지로 내보낼 때 사진 폴더에 저장합니다.</td></tr>
+    <tr><td>iOS · 카메라</td><td>종이 문서를 스캔할 때 사용합니다.</td></tr>
+    <tr><td>iOS · 사진 보관함 접근 / 추가</td><td>PDF로 만들 사진을 고르고, 이미지로 내보낸 페이지를 저장합니다.</td></tr>
+</table>
+<h2>3. 광고 (Google AdMob)</h2><p>무료 사용자에게는 작업 결과 화면에만 Google AdMob 배너 광고가 표시됩니다. 광고는 <b>비개인화 광고</b>로만 요청하며 앱은 추적 권한(ATT)을 요청하지 않습니다. 광고 전송·빈도 제한·부정 클릭 방지·측정을 위해 Google이 기기 식별자(Android 광고 ID 등), IP 주소, 기기·앱 정보를 수집할 수 있습니다. 유럽경제지역(EEA)·영국 사용자에게는 Google의 동의 관리 도구(UMP)로 동의를 받고, 설정 &gt; PRO 아래 “광고 개인정보 설정”에서 언제든 바꿀 수 있습니다. PRO 사용자에게는 광고 SDK를 시작하지 않습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 사이트·앱의 데이터를 사용하는 방법</a>을 참고하세요.</p>
+<h2>4. 결제</h2><p>PRO(평생 1회 결제)는 Google Play 결제 또는 Apple App Store로 처리됩니다. 결제 정보는 각 스토어가 처리하며 운영자는 받지 않습니다. 앱은 PRO 보유 여부만 기기에 저장하고, 스토어의 구매 기록으로 복원합니다. 구매 확인용 서버는 없습니다.</p>
+<h2>Google ML Kit (문서 마스터)</h2><p>문서 스캔(Android)과 글자 인식(OCR)은 Google ML Kit를 사용하며 기기 안에서 처리됩니다. 문서 이미지와 인식한 글자는 Google로 전송되지 않습니다. 다만 ML Kit는 서비스 품질 개선을 위해 기기 정보, 앱 정보, API 사용 통계·성능 지표 같은 진단 정보를 Google에 보낼 수 있습니다. 자세한 내용은 <a href="https://developers.google.com/ml-kit/terms">ML Kit 약관</a>을 참고하세요.</p>
+<h2>5. 백업</h2><p>Android 백업에는 앱 설정만 포함되고 결과 파일·작업 기록은 제외됩니다. iPhone·iPad에서는 iOS 기기 백업(iCloud 또는 컴퓨터) 설정에 따라 앱 데이터가 백업될 수 있습니다.</p>
+<h2>6. 아동</h2><p>이 앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<h2>7. 변경</h2><p>이 방침이 바뀌면 이 페이지의 개정일을 갱신합니다.</p>
+<h2>8. 문의</h2><p>개인정보 관련 문의: devmlache@gmail.com</p>
+</section>
+<section lang-block="en">
+<h1>Doc Master Privacy Policy</h1>
+<p class="muted">Last updated: 2026-12-04</p>
+<p>Doc Master (“the app”) has no sign-up, no login and no developer server. Photos, documents and videos are processed only on your device and are never sent to the developer.</p>
+<h2>1. Information we collect</h2><p>The developer does not collect, store or transmit any personal information. Job history (file names, sizes, dates) and settings are kept only on your device and are deleted when you clear history in Settings or uninstall the app.</p>
+<h2>2. Permissions and why they are used</h2>
+<table>
+    <tr><th>Permission / access</th><th>Purpose</th></tr>
+    <tr><td>Android · Internet (INTERNET)</td><td>Used for ads, Google Play billing and installing the Google ML Kit document scanner module (Google Play services). Documents are processed on the device.</td></tr>
+    <tr><td>Android · Camera scanning</td><td>The Google ML Kit document scanner (a Google Play services screen) uses the camera. Scanned pages are returned only to this app.</td></tr>
+    <tr><td>Android · Write storage (Android 8–9 only)</td><td>Saves PDF pages you export as images to Pictures.</td></tr>
+    <tr><td>iOS · Camera</td><td>Used to scan paper documents.</td></tr>
+    <tr><td>iOS · Photo library / add to library</td><td>Choose photos to turn into a PDF, and save pages exported as images.</td></tr>
+</table>
+<h2>3. Advertising (Google AdMob)</h2><p>Free users see a Google AdMob banner only on result screens. Ads are requested as <b>non-personalized ads</b> only, and the app does not ask for tracking permission (ATT). To deliver ads, cap their frequency, prevent fraud and measure them, Google may collect device identifiers (such as the Android advertising ID), IP address, and device and app information. Users in the EEA and UK are asked for consent through Google’s consent tool (UMP) and can change it any time under Settings &gt; PRO &gt; “Ad privacy choices”. The ad SDK is not started for PRO users. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</p>
+<h2>4. Purchases</h2><p>PRO (a one-time lifetime purchase) is processed by Google Play Billing or the Apple App Store. Payment details are handled by the store and never reach the developer. The app stores only whether PRO is owned on the device and restores it from the store’s purchase record. There is no purchase-verification server.</p>
+<h2>Google ML Kit (Doc Master)</h2><p>Document scanning (Android) and text recognition (OCR) use Google ML Kit and run on the device. Document images and recognized text are not sent to Google. ML Kit may send diagnostic information such as device and app information, API usage statistics and performance metrics to Google to improve the service. See the <a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>.</p>
+<h2>5. Backups</h2><p>Android backups include app settings only; results and job history are excluded. On iPhone and iPad, app data may be included in iOS device backups (iCloud or computer) according to your backup settings.</p>
+<h2>6. Children</h2><p>The app is not directed at children under 13 and does not knowingly collect children’s personal information.</p>
+<h2>7. Changes</h2><p>If this policy changes, the date at the top of this page is updated.</p>
+<h2>8. Contact</h2><p>Privacy questions: devmlache@gmail.com</p>
+</section>
+<script>
+  function show(l) {
+    document.querySelectorAll('[lang-block]').forEach(function (e) { e.classList.toggle('on', e.getAttribute('lang-block') === l); });
+    document.querySelectorAll('.toggle button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.l === l); });
+    document.documentElement.lang = l;
+  }
+  document.querySelectorAll('.toggle button').forEach(function (b) { b.onclick = function () { show(b.dataset.l); history.replaceState(null, '', '#' + b.dataset.l); }; });
+  var h = location.hash.slice(1);
+  show(h === 'ko' || h === 'en' ? h : ((navigator.language || 'en').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'));
+</script>
+</body>
+</html>
